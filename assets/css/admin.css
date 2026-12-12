@@ -1,0 +1,53 @@
+.ogd-scanner-wrap .ogd-scanner-path {
+    font-size: 14px;
+}
+
+.ogd-scanner-wrap .ogd-scanner-breadcrumbs {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.ogd-scanner-wrap .ogd-scanner-search {
+    margin-bottom: 12px;
+}
+
+.ogd-scanner-wrap .ogd-scanner-search input[type="search"] {
+    min-width: 240px;
+}
+
+.ogd-scanner-wrap .ogd-scanner-totals {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ogd-scanner-wrap .ogd-scanner-delete {
+    margin: 0;
+}
+
+.ogd-scanner-wrap .ogd-scanner-actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.ogd-scanner-wrap .ogd-scanner-actions .ogd-scanner-delete {
+    display: inline;
+}
+
+.ogd-scanner-wrap .ogd-scanner-disabled {
+    color: #999;
+}
+
+.ogd-scanner-editor textarea {
+    width: 100%;
+    min-height: 480px;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    white-space: pre;
+    overflow: auto;
+}
+
+.ogd-scanner-editor .ogd-scanner-editor-actions {
+    margin-top: 12px;
+}
